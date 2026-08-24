@@ -29,7 +29,7 @@ from urllib.parse import urljoin
 # ⚙️ BOT CONFIGURATION (Easy Setup)
 # Change your Bot Token, Owner ID, Usernames, Links & Credentials here!
 # ==========================================
-TOKEN = "8918210701:AAHSYjajgmuM1aGe2kIwjIe2LFVDEyiLWAw"
+TOKEN = ""
 OWNER_ID = 8054455493  # Replace with your Telegram User ID
 OWNER_USERNAME = ""  # Without @
 
