@@ -31,7 +31,7 @@ from urllib.parse import urljoin
 # ==========================================
 TOKEN = ""
 OWNER_ID = 8054455493  # Replace with your Telegram User ID
-OWNER_USERNAME = ""  # Without @
+OWNER_USERNAME = "8918210701:AAErPbyZGSpt7A8LlXacWMOBwBB_wsifgOk"  # Without @
 
 # Support & Contact Links
 SUPPORT_LINK = f"https://t.me/{OWNER_USERNAME}"
