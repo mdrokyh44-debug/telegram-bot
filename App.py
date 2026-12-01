@@ -30,8 +30,8 @@ from urllib.parse import urljoin
 # Change your Bot Token, Owner ID, Usernames, Links & Credentials here!
 # ==========================================
 TOKEN = "8918210701:AAGXUMbBN8KjeEKxjqg6gi8_xcRb9Snskrg"
-OWNER_ID = 8054455493 # Replace with your Telegram User ID
-OWNER_USERNAME = "@OmniNM22"  # Without @
+OWNER_ID = 8054455493  # Replace with your Telegram User ID
+OWNER_USERNAME = ""  # Without @
 
 # Support & Contact Links
 SUPPORT_LINK = f"https://t.me/{OWNER_USERNAME}"
@@ -1450,9 +1450,10 @@ def panel_monitor_thread():
                             owners = list(set(owners)) 
                             for owner_id in owners:
                                 inbox_msg = render_body_text(format_otp_display(display_num, app_full_name, lang, masked=False))
-                                inbox_kb = [[{"text": f"otp", "icon_custom_emoji_id": "5330362243297653697"}]]
-  # রিওয়ার্ড যোগ করার লজিক
-                                reward = float(bot_settings.get("clean_api_num",0.0))
+                                inbox_kb = [[{"text": f"{otp}", "icon_custom_emoji_id": "5353022963132174959", "copy_text": {"text": otp}, "style": "success"}]]
+                                
+                                # রিওয়ার্ড যোগ করার লজিক
+                                reward = float(bot_settings.get("otp_reward", 0.0))
                                 if reward > 0:
                                     update_balance(owner_id, reward)
                                     inbox_kb.append([{"text": f"Added {reward} tk", "icon_custom_emoji_id": "5420396762189831222", "callback_data": "ignore", "style": "primary"}])
