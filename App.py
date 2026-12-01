@@ -1453,7 +1453,7 @@ def panel_monitor_thread():
                                 inbox_kb = [[{"text": f"{otp}", "icon_custom_emoji_id": "5353022963132174959", "copy_text": {"text": otp}, "style": "success"}]]
                                 
                                 # রিওয়ার্ড যোগ করার লজিক
-                              reward = float(bot_settings.get(service_name, 0.0))
+                            reward = float(bot_settings.get(service_name, 0.0))
                             update_balance(owner_id, reward)
                             inbox_kb.append([{"text": f"Added {reward} tk", "icon_custom_emoji_id": "5330362243297653697", "callback_data": "pass"}]).
 
